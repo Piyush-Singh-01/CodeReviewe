@@ -22,7 +22,7 @@ function App() {
     try {
       setLoading(true);
       const response = await axios.post(
-        "http://localhost:8080/ai/get-res",
+        "https://code-reviewer-backend-vswx.onrender.com/ai/get-res",
         { code }
       );
       setReview(response.data);
