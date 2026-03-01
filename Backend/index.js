@@ -6,7 +6,7 @@ const app = express();
 const cors = require("cors");
 
 app.use(cors({
-     origin: 'http://localhost:5173',
+     origin: 'https://code-reviewer-1cmg.onrender.com',
      credentials: true
 }));
 
